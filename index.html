@@ -90,12 +90,12 @@
 
         <p>สำหรับบุคลากรโรงเรียนบ้านสากอ</p>
 
-<a id="enter"
-   href="https://script.google.com/macros/s/AKfycbxVm3c310Al5cRbufrpbKXt4MY9KE27h4frVvJlU22SFkNRLCwSGj8SWFXgP8XELjsz/exec"
-   target="_blank"
-   rel="noopener noreferrer">
-    เข้าสู่ระบบด้วยบัญชี Google
-</a>
+        <a id="enter"
+           href="https://script.google.com/macros/s/AKfycbxiPVCWSv1K_SWZJgiKRaI-IEQUb2VpX3NFgFYq0TsD9x753lLGmgfmRvDK9G60ZAgS/exec"
+           target="_blank"
+           rel="noopener noreferrer">
+            เข้าสู่ระบบด้วยบัญชี Google
+        </a>
 
         <p id="status">
             SAKO SMART CLASSROOM V7.8
@@ -103,16 +103,19 @@
 
     </main>
 
-<script src="config.js"></script>
+    <script src="config.js?v=7.8.1"></script>
 
-<script>
-    document.getElementById('enter').href = APP_URL;
+    <script>
+        if (typeof APP_URL !== 'undefined' && APP_URL) {
+            document.getElementById('enter').href = APP_URL;
+        }
 
-    if ('serviceWorker' in navigator) {
-        navigator.serviceWorker
-            .register('sw.js')
-            .catch(console.warn);
-    }
-</script>
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker
+                .register('sw.js')
+                .catch(console.warn);
+        }
+    </script>
+
 </body>
 </html>

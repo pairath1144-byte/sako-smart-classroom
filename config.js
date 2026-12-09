@@ -1,1 +1,1 @@
-const APP_URL = 'https://script.google.com/a/macros/nara2.go.th/s/AKfycbxiPVCWSv1K_SWZJgiKRaI-IEQUb2VpX3NFgFYq0TsD9x753lLGmgfmRvDK9G60ZAgS/exec';
+const APP_URL = 'https://script.google.com/macros/s/AKfycbxVm3c310Al5cRbufrpbKXt4MY9KE27h4frVvJlU22SFkNRLCwSGj8SWFXgP8XELjsz/exec';
